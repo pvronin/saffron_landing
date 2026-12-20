@@ -1,0 +1,6 @@
+{
+  "name": "زَرخیز — زعفران اصیل قائنات",
+  "description": "خانه زعفران زَرخیز؛ تجربه بصری و حرکتی از برداشت سپیده‌دم در قائنات تا دم‌آوری طلای سرخ با استاندارد آزمایشگاهی ایزو ۳۶۳۲.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
